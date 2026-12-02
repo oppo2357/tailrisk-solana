@@ -50,7 +50,7 @@ Most DeFi calculators show optimistic fee APRs and frictionless backtests that b
 
 ### 1. Install & Test
 ```bash
-git clone <this-repo-url>
+git clone https://github.com/oppo2357/tailrisk-solana.git
 cd tailrisk-solana
 cp .env.example .env
 npm install
