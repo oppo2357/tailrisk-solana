@@ -1,0 +1,37 @@
+{
+  "name": "tailrisk-solana",
+  "version": "1.0.0",
+  "description": "Solana CLMM LP planner, survivorship-bias-free DEX strategy backtester, wallet swap execution auditor, and tokenized stock (RWA) spread monitor powered by CoinGecko API and Solana RPC.",
+  "type": "module",
+  "main": "dist/src/server.js",
+  "bin": {
+    "tailrisk": "dist/src/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node --enable-source-maps dist/src/server.js",
+    "dev": "tsc -p tsconfig.json && node --enable-source-maps dist/src/server.js",
+    "cli": "node --enable-source-maps dist/src/cli.js",
+    "test": "tsc -p tsconfig.json && node --test dist/tests/*.test.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "solana",
+    "coingecko",
+    "defi",
+    "clmm",
+    "backtester",
+    "impermanent-loss",
+    "execution-quality",
+    "rwa",
+    "quant"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
