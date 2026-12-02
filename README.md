@@ -1,5 +1,6 @@
 # TailRisk — Solana Quantitative LP Planner, Backtester & Execution Auditor
 
+> **Live Demo**: https://tailrisk-solana-262249810904.us-central1.run.app  
 > **Data by [CoinGecko API](https://www.coingecko.com/en/api)** · Verified against **Solana Mainnet JSON-RPC**
 
 **TailRisk** is an open-source quantitative risk, LP planning, survivorship-bias-free backtesting, and on-chain swap execution auditing workstation for Solana's long-tail DEX and tokenized equity (`xStocks` / RWA) markets.
